@@ -1,6 +1,7 @@
 import pytest
 from envio import gastos_envio
 
+# Inician las pruebas
 
 def test_por_debajo_de_50():
     assert gastos_envio(49.99) == 5
